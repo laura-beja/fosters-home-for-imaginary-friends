@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+    <head>
+        <meta charset="utf-8">
+        <link href="images/icon.ico" rel="icon"> <!--icon ref: https://www.cleanpng.com/png-television-show-bloo-mr-herriman-imaginary-friend-3764851/preview.html -->
+        <title>Foster's Home for Imaginary Friends</title>
+        <link rel="stylesheet" href="fosters.css">
+    </head>
+    <header>
+        <a href="homefosters.html"><img src="images/icon.ico" alt="show icon" ></a>
+        <nav> 
+            <h2>Foster's Home for Imaginary friends</h2>
+            <a href="homefosters.html">Homepage</a>
+            <a href="resources.html">Resources</a>
+            <a href="fanartform.html">Competition</a>
+            <a href="ContactUs.html">Contact Us</a>  
+            <a href="FAQ.html">FAQ</a>
+            <a href="game.html">Game</a>    
+        </nav>
+        
+    </header>
+    <body>
+        <main>
+            <h1>
+                Fan Art Competition
+            </h1>
+            <p>
+                We are happy to announce that we will be hosting a monthly fan art competition! This consist of fans from all 
+                over the world submitting a drawn picture of our beloved show and of course the winner will receive a PRIZE!
+                If you are interested in participating please fill in your details below. Best of Luck!
+            </p>
+            <h2>
+                Competition Form:
+            </h2>
+            <form method="post" action="https://webdevcit.com/displayvalues.php" target="_blank">
+                <p>
+                    <label>First Name*:</label><input required type="text" name="firstname" autocomplete="on">
+                </p>
+                <p>
+                     <label>Last Name:</label><input type="text" name="lastname" autocomplete="on">
+                </p>
+                <P>
+                    <label>Email*:</label><input required type="email" name="email" autocomplete="on">
+                </P>
+                <p>  
+                    <label>Phone:</label><input type="tel" name="phone" autocomplete="on">
+                </p>
+                <p>
+                    <label>Preferred Method of Contact: </label>
+                    <select name="method of contact">
+                        <option>Please Select...</option>
+                        <option value="Email">Email</option>
+                        <option value="WhatsApp">WhatsApp</option>
+                        <option value="Zoom">Zoom</option>
+                        <option value="Text Message">Text Message</option>
+                    </select>
+                </p>
+                <p>
+                    <label>Date of Birth: </label> 
+                    <input type="date" id="birthday" name="birthday">
+                </p>
+                <p>
+                    <label>Want to receive updates from this fan site?</label>
+                    <select name="receive updates">
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </p>
+                <p>
+                    Upload your art: <input type="file" name="file" value="accept">
+                </p>
+                <p>
+                    <legend>Write about your favourite episode or comment:</legend>
+                    <textarea name="comments" cols="80" rows="5" placeholder="Type comments here"></textarea>
+                </p>
+                <p>
+                    <label>Favorite Character:</label>
+                    <label><input name="character" type="checkbox" value="Bloo">Bloo</label>
+                    <label><input name="character" type="checkbox" value="Mac">Mac</label>
+                    <label><input name="character" type="checkbox" value="Frankie Foster">Frankie Foster</label>
+                    <label><input name="character" type="checkbox" value="Coco">Coco</label>
+                    <label><input name="character" type="checkbox" value="Eduardo">Eduardo</label>
+                </p>
+                <p>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Cancel">
+                </p>
+            </form>
+        </main>
+    </body>
+    <footer>
+        <p>&copy; 2022  By Laura Bejarano. All graphics on this website are referenced in comments in the code</p>
+    </footer>
+
+</html>
